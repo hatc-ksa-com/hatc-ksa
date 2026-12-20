@@ -59,14 +59,26 @@
     "company": "INDIVIDUAL",
     "certType": "HAT" 
   },
-  "121086": {
-    "certNo": "121086",
+  "12108aa6": {
+    "certNo": "12108aa6",
     "name": "BAHADUR ALI AKBAR",
     "idNo": "2478695741",
     "dob": "/",
     "course": "STANDBY MAN TRAINING",
     "type": "Health & Safety",
     "duration": "20-Jan-2026 To 19-Jan-2028",
+    "nationality": "BANGLADESHI",
+    "company": "INDIVIDUAL",
+    "certType": "HAT"
+  },
+   "121265": {
+    "certNo": "121265",
+    "name": "ABDULLAH ALL NOMAN",
+    "idNo": "2617780040",
+    "dob": "/",
+    "course": "FIRE WATCH TRAINING (Hazard recognition, Fire safety,SCBA,Gas testing)",
+    "type": "Health & Safety",
+    "duration": "20-Aug-2026 To 19-Aug-2028",
     "nationality": "BANGLADESHI",
     "company": "INDIVIDUAL",
     "certType": "HAT"
